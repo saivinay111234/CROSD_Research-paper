@@ -1,0 +1,212 @@
+\begin{thebibliography}{32}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Ang et~al.(2025)Ang, Yao, Bao, Feng, Huang, Tung, and
+  Huang]{ang2025rfod}
+Yihao Ang, Peicheng Yao, Yifan Bao, Yizhe Feng, Qiang Huang, Anthony K.~H.
+  Tung, and Zhiyong Huang.
+\newblock {RFOD}: Random forest-based outlier detection for tabular data.
+\newblock \emph{arXiv preprint arXiv:2510.08747}, 2025.
+
+\bibitem[Bandaragoda et~al.(2018)Bandaragoda, Ting, Albrecht, Liu, Zhu, and
+  Wells]{bandaragoda2018isolation}
+Tharindu~R. Bandaragoda, Kai~Ming Ting, David Albrecht, Fei~Tony Liu, Ye~Zhu,
+  and Jonathan~R. Wells.
+\newblock Isolation-based anomaly detection using nearest-neighbor ensembles.
+\newblock \emph{Computational Intelligence}, 34\penalty0 (4):\penalty0
+  968--998, 2018.
+
+\bibitem[Breunig et~al.(2000)Breunig, Kriegel, Ng, and Sander]{breunig2000lof}
+Markus~M. Breunig, Hans-Peter Kriegel, Raymond~T. Ng, and J{\"o}rg Sander.
+\newblock {LOF}: Identifying density-based local outliers.
+\newblock In \emph{Proceedings of the ACM SIGMOD International Conference on
+  Management of Data}, pages 93--104. ACM, 2000.
+
+\bibitem[Chandola et~al.(2009)Chandola, Banerjee, and
+  Kumar]{chandola2009anomaly}
+Varun Chandola, Arindam Banerjee, and Vipin Kumar.
+\newblock Anomaly detection: A survey.
+\newblock \emph{ACM Computing Surveys}, 41\penalty0 (3):\penalty0 1--58, 2009.
+
+\bibitem[Chatterjee(2021)]{chatterjee2021new}
+Sourav Chatterjee.
+\newblock A new coefficient of correlation.
+\newblock \emph{Journal of the American Statistical Association}, 116\penalty0
+  (536):\penalty0 2009--2022, 2021.
+
+\bibitem[Dem{\v{s}}ar(2006)]{demsar2006statistical}
+Janez Dem{\v{s}}ar.
+\newblock Statistical comparisons of classifiers over multiple data sets.
+\newblock \emph{Journal of Machine Learning Research}, 7\penalty0 (1):\penalty0
+  1--30, 2006.
+
+\bibitem[Dette et~al.(2013)Dette, Siburg, and Stoimenov]{dette2013copula}
+Holger Dette, Karl~Friedrich Siburg, and Pavel~A. Stoimenov.
+\newblock A copula-based non-parametric measure of regression dependence.
+\newblock \emph{Scandinavian Journal of Statistics}, 40\penalty0 (1):\penalty0
+  21--41, 2013.
+
+\bibitem[Friedman(1937)]{friedman1937use}
+Milton Friedman.
+\newblock The use of ranks to avoid the assumption of normality implicit in the
+  analysis of variance.
+\newblock \emph{Journal of the American Statistical Association}, 32\penalty0
+  (200):\penalty0 675--701, 1937.
+
+\bibitem[Goldstein and Dengel(2012)]{goldstein2012hbos}
+Markus Goldstein and Andreas Dengel.
+\newblock Histogram-based outlier score ({HBOS}): A fast unsupervised anomaly
+  detection algorithm.
+\newblock In \emph{KI-2012: Poster and Demo Track}, pages 59--63, 2012.
+
+\bibitem[Han et~al.(2022)Han, Hu, Huang, Jiang, and Zhao]{han2022adbench}
+Songqiao Han, Xiyang Hu, Hailiang Huang, Mingqi Jiang, and Yue Zhao.
+\newblock {ADBench}: Anomaly detection benchmark.
+\newblock In \emph{Advances in Neural Information Processing Systems
+  (NeurIPS)}, volume~35, pages 32142--32159, 2022.
+
+\bibitem[Holm(1979)]{holm1979simple}
+Sture Holm.
+\newblock A simple sequentially rejective multiple test procedure.
+\newblock \emph{Scandinavian Journal of Statistics}, 6\penalty0 (2):\penalty0
+  65--70, 1979.
+
+\bibitem[Kriegel et~al.(2008)Kriegel, Schubert, and Zimek]{kriegel2008angle}
+Hans-Peter Kriegel, Matthias Schubert, and Arthur Zimek.
+\newblock Angle-based outlier detection in high-dimensional data.
+\newblock In \emph{Proceedings of the 14th ACM SIGKDD International Conference
+  on Knowledge Discovery and Data Mining}, pages 444--452. ACM, 2008.
+
+\bibitem[Li et~al.(2020)Li, Zhao, Botta, Ionescu, and Hu]{li2020copod}
+Zheng Li, Yue Zhao, Nicola Botta, Cezar Ionescu, and Xiyang Hu.
+\newblock {COPOD}: Copula-based outlier detection.
+\newblock In \emph{Proceedings of the IEEE International Conference on Data
+  Mining (ICDM)}, pages 1118--1123. IEEE, 2020.
+
+\bibitem[Li et~al.(2023)Li, Zhao, Hu, Botta, Ionescu, and Chen]{li2023ecod}
+Zheng Li, Yue Zhao, Xiyang Hu, Nicola Botta, Cezar Ionescu, and George~H. Chen.
+\newblock {ECOD}: Unsupervised outlier detection using empirical cumulative
+  distribution functions.
+\newblock \emph{IEEE Transactions on Knowledge and Data Engineering},
+  35\penalty0 (12):\penalty0 12181--12193, 2023.
+
+\bibitem[Li and van Leeuwen(2023)]{li2023explainable}
+Zhong Li and Matthijs van Leeuwen.
+\newblock Explainable contextual anomaly detection using quantile regression
+  forests.
+\newblock \emph{arXiv preprint arXiv:2302.11239}, 2023.
+
+\bibitem[Lin and Han(2023)]{lin2023boosting}
+Zhexiao Lin and Fang Han.
+\newblock On boosting the power of {Chatterjee}'s rank correlation.
+\newblock \emph{Biometrika}, 110\penalty0 (2):\penalty0 283--299, 2023.
+
+\bibitem[Liu et~al.(2008)Liu, Ting, and Zhou]{liu2008isolation}
+Fei~Tony Liu, Kai~Ming Ting, and Zhi-Hua Zhou.
+\newblock Isolation forest.
+\newblock In \emph{Proceedings of the IEEE International Conference on Data
+  Mining (ICDM)}, pages 413--422. IEEE, 2008.
+
+\bibitem[Livernoche et~al.(2024)Livernoche, Jain, Hezaveh, and
+  Ravanbakhsh]{livernoche2024diffusion}
+Victor Livernoche, Vineet Jain, Yashar Hezaveh, and Siamak Ravanbakhsh.
+\newblock On diffusion modeling for anomaly detection.
+\newblock In \emph{International Conference on Learning Representations
+  (ICLR)}, 2024.
+
+\bibitem[Loftsgaarden and Quesenberry(1965)]{loftsgaarden1965nonparametric}
+Don~O. Loftsgaarden and Charles~P. Quesenberry.
+\newblock A nonparametric estimate of a multivariate density function.
+\newblock \emph{The Annals of Mathematical Statistics}, 36\penalty0
+  (3):\penalty0 1049--1051, 1965.
+
+\bibitem[Nelsen(2006)]{nelsen2006introduction}
+Roger~B. Nelsen.
+\newblock \emph{An Introduction to Copulas}.
+\newblock Springer, New York, 2nd edition, 2006.
+
+\bibitem[Pevn{\'y}(2016)]{pevny2016loda}
+Tom{\'a}{\v{s}} Pevn{\'y}.
+\newblock Loda: Lightweight on-line detector of anomalies.
+\newblock \emph{Machine Learning}, 102\penalty0 (2):\penalty0 275--304, 2016.
+
+\bibitem[Ramaswamy et~al.(2000)Ramaswamy, Rastogi, and
+  Shim]{ramaswamy2000efficient}
+Sridhar Ramaswamy, Rajeev Rastogi, and Kyuseok Shim.
+\newblock Efficient algorithms for mining outliers from large data sets.
+\newblock In \emph{Proceedings of the ACM SIGMOD International Conference on
+  Management of Data}, pages 427--438. ACM, 2000.
+
+\bibitem[Ruff et~al.(2018)Ruff, Vandermeulen, Goernitz, Deecke, Siddiqui,
+  Binder, M{\"u}ller, and Kloft]{ruff2018deep}
+Lukas Ruff, Robert Vandermeulen, Nico Goernitz, Lucas Deecke, Shoaib~Ahmed
+  Siddiqui, Alexander Binder, Emmanuel M{\"u}ller, and Marius Kloft.
+\newblock Deep one-class classification.
+\newblock In \emph{Proceedings of the 35th International Conference on Machine
+  Learning (ICML)}, volume~80, pages 4393--4402. PMLR, 2018.
+
+\bibitem[Ruff et~al.(2021)Ruff, Kauffmann, Vandermeulen, Montavon, Samek,
+  Kloft, Dietterich, and M{\"u}ller]{ruff2021unifying}
+Lukas Ruff, Jacob~R. Kauffmann, Robert~A. Vandermeulen, Gr{\'e}goire Montavon,
+  Wojciech Samek, Marius Kloft, Thomas~G. Dietterich, and Klaus-Robert
+  M{\"u}ller.
+\newblock A unifying review of deep and shallow anomaly detection.
+\newblock \emph{Proceedings of the IEEE}, 109\penalty0 (5):\penalty0 756--795,
+  2021.
+
+\bibitem[Sch{\"o}lkopf et~al.(2001)Sch{\"o}lkopf, Platt, Shawe-Taylor, Smola,
+  and Williamson]{scholkopf2001estimating}
+Bernhard Sch{\"o}lkopf, John~C. Platt, John Shawe-Taylor, Alex~J. Smola, and
+  Robert~C. Williamson.
+\newblock Estimating the support of a high-dimensional distribution.
+\newblock \emph{Neural Computation}, 13\penalty0 (7):\penalty0 1443--1471,
+  2001.
+
+\bibitem[Shenkar and Wolf(2022)]{shenkar2022anomaly}
+Tom Shenkar and Lior Wolf.
+\newblock Anomaly detection for tabular data with internal contrastive
+  learning.
+\newblock In \emph{International Conference on Learning Representations
+  (ICLR)}, 2022.
+
+\bibitem[Shyu et~al.(2003)Shyu, Chen, Sarinnapakorn, and Chang]{shyu2003novel}
+Mei-Ling Shyu, Shu-Ching Chen, Kanoksri Sarinnapakorn, and LiWu Chang.
+\newblock A novel anomaly detection scheme based on principal component
+  classifier.
+\newblock In \emph{Proceedings of the IEEE Foundations and New Directions of
+  Data Mining Workshop}, pages 172--179. IEEE Press, 2003.
+
+\bibitem[Sklar(1959)]{sklar1959fonctions}
+Abe Sklar.
+\newblock Fonctions de r{\'e}partition {\`a} $n$ dimensions et leurs marges.
+\newblock \emph{Publications de l'Institut de Statistique de l'Universit{\'e}
+  de Paris}, 8:\penalty0 229--231, 1959.
+
+\bibitem[Song et~al.(2007)Song, Wu, Jermaine, and Ranka]{song2007conditional}
+Xiuyao Song, Mingxi Wu, Christopher Jermaine, and Sanjay Ranka.
+\newblock Conditional anomaly detection.
+\newblock \emph{IEEE Transactions on Knowledge and Data Engineering},
+  19\penalty0 (5):\penalty0 631--645, 2007.
+
+\bibitem[Stone(1980)]{stone1980optimal}
+Charles~J. Stone.
+\newblock Optimal rates of convergence for nonparametric estimators.
+\newblock \emph{The Annals of Statistics}, 8\penalty0 (6):\penalty0 1348--1360,
+  1980.
+
+\bibitem[Wilcoxon(1945)]{wilcoxon1945individual}
+Frank Wilcoxon.
+\newblock Individual comparisons by ranking methods.
+\newblock \emph{Biometrics Bulletin}, 1\penalty0 (6):\penalty0 80--83, 1945.
+
+\bibitem[Zhao et~al.(2019)Zhao, Nasrullah, and Li]{zhao2019pyod}
+Yue Zhao, Zain Nasrullah, and Zheng Li.
+\newblock {PyOD}: A python toolbox for scalable outlier detection.
+\newblock \emph{Journal of Machine Learning Research}, 20\penalty0
+  (96):\penalty0 1--7, 2019.
+
+\end{thebibliography}

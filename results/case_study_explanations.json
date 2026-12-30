@@ -1,0 +1,143 @@
+{
+  "27_PageBlocks": {
+    "sample_idx": 1488,
+    "total_score_nats": 52.147,
+    "total_percentile": 99.96,
+    "marg_nats": 31.627,
+    "marg_percentile": 99.54,
+    "cond_nats_scaled": 20.52,
+    "cond_percentile": 100.0,
+    "cond_share_pct": 39.4,
+    "top_marginal_features": [
+      {
+        "feature": 0,
+        "nats": 7.494
+      },
+      {
+        "feature": 3,
+        "nats": 6.028
+      },
+      {
+        "feature": 5,
+        "nats": 4.276
+      }
+    ],
+    "top_violated_edges": [
+      {
+        "cond_feat": 2,
+        "target_feat": 1,
+        "xi": 0.734,
+        "delta_nats": 4.874,
+        "sparsity_ratio": 130.8
+      },
+      {
+        "cond_feat": 8,
+        "target_feat": 1,
+        "xi": 0.678,
+        "delta_nats": 4.431,
+        "sparsity_ratio": 84.1
+      },
+      {
+        "cond_feat": 7,
+        "target_feat": 1,
+        "xi": 0.604,
+        "delta_nats": 4.43,
+        "sparsity_ratio": 83.9
+      }
+    ]
+  },
+  "44_Wilt": {
+    "sample_idx": 4682,
+    "total_score_nats": 17.365,
+    "total_percentile": 99.17,
+    "marg_nats": 8.823,
+    "marg_percentile": 89.98,
+    "cond_nats_scaled": 8.542,
+    "cond_percentile": 99.98,
+    "cond_share_pct": 49.2,
+    "top_marginal_features": [
+      {
+        "feature": 1,
+        "nats": 3.339
+      },
+      {
+        "feature": 4,
+        "nats": 2.248
+      },
+      {
+        "feature": 0,
+        "nats": 1.653
+      }
+    ],
+    "top_violated_edges": [
+      {
+        "cond_feat": 1,
+        "target_feat": 2,
+        "xi": 0.655,
+        "delta_nats": 4.704,
+        "sparsity_ratio": 110.4
+      },
+      {
+        "cond_feat": 2,
+        "target_feat": 1,
+        "xi": 0.659,
+        "delta_nats": 2.802,
+        "sparsity_ratio": 16.5
+      },
+      {
+        "cond_feat": 3,
+        "target_feat": 2,
+        "xi": 0.142,
+        "delta_nats": 1.802,
+        "sparsity_ratio": 6.1
+      }
+    ]
+  },
+  "4_breastw": {
+    "sample_idx": 312,
+    "total_score_nats": 16.62,
+    "total_percentile": 98.68,
+    "marg_nats": 3.899,
+    "marg_percentile": 65.45,
+    "cond_nats_scaled": 12.721,
+    "cond_percentile": 100.0,
+    "cond_share_pct": 76.5,
+    "top_marginal_features": [
+      {
+        "feature": 0,
+        "nats": 1.593
+      },
+      {
+        "feature": 5,
+        "nats": 0.948
+      },
+      {
+        "feature": 6,
+        "nats": 0.679
+      }
+    ],
+    "top_violated_edges": [
+      {
+        "cond_feat": 1,
+        "target_feat": 0,
+        "xi": 0.274,
+        "delta_nats": 5.231,
+        "sparsity_ratio": 187.0
+      },
+      {
+        "cond_feat": 1,
+        "target_feat": 7,
+        "xi": 0.443,
+        "delta_nats": 5.231,
+        "sparsity_ratio": 187.0
+      },
+      {
+        "cond_feat": 2,
+        "target_feat": 0,
+        "xi": 0.284,
+        "delta_nats": 5.156,
+        "sparsity_ratio": 173.5
+      }
+    ]
+  }
+}

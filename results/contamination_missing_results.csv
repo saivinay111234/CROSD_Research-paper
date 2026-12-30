@@ -1,0 +1,862 @@
+test_type,level,dataset,seed,model,auroc
+contamination,0.0,6_cardio,42,CRSOD,0.9733256682954872
+contamination,0.0,6_cardio,42,ECOD,0.9498419085944236
+contamination,0.0,6_cardio,42,IForest,0.9565392354124749
+contamination,0.0,6_cardio,42,KNN,0.9237424547283702
+contamination,0.0,6_cardio,42,LOF,0.9113250934176487
+contamination,0.02,6_cardio,42,CRSOD,0.9643288301235988
+contamination,0.02,6_cardio,42,ECOD,0.946162690428284
+contamination,0.02,6_cardio,42,IForest,0.9558781258982466
+contamination,0.02,6_cardio,42,KNN,0.9027594136246048
+contamination,0.02,6_cardio,42,LOF,0.8698764012647313
+contamination,0.05,6_cardio,42,CRSOD,0.9510204081632653
+contamination,0.05,6_cardio,42,ECOD,0.9403851681517676
+contamination,0.05,6_cardio,42,IForest,0.9525725783271055
+contamination,0.05,6_cardio,42,KNN,0.829146306409888
+contamination,0.05,6_cardio,42,LOF,0.7044553032480597
+contamination,0.1,6_cardio,42,CRSOD,0.9286864041391205
+contamination,0.1,6_cardio,42,ECOD,0.9313595860879562
+contamination,0.1,6_cardio,42,IForest,0.9386892785283127
+contamination,0.1,6_cardio,42,KNN,0.6917217591261856
+contamination,0.1,6_cardio,42,LOF,0.5817763725208392
+contamination,0.15,6_cardio,42,CRSOD,0.9173038229376258
+contamination,0.15,6_cardio,42,ECOD,0.9232250646737568
+contamination,0.15,6_cardio,42,IForest,0.9246047714860592
+contamination,0.15,6_cardio,42,KNN,0.5887898821500431
+contamination,0.15,6_cardio,42,LOF,0.5590112101178499
+contamination,0.0,6_cardio,43,CRSOD,0.9714285714285714
+contamination,0.0,6_cardio,43,ECOD,0.9488646162690428
+contamination,0.0,6_cardio,43,IForest,0.9500431158378845
+contamination,0.0,6_cardio,43,KNN,0.923914918079908
+contamination,0.0,6_cardio,43,LOF,0.8970106352400116
+contamination,0.02,6_cardio,43,CRSOD,0.9582351250359299
+contamination,0.02,6_cardio,43,ECOD,0.9435757401552171
+contamination,0.02,6_cardio,43,IForest,0.9373095717160104
+contamination,0.02,6_cardio,43,KNN,0.8893360160965795
+contamination,0.02,6_cardio,43,LOF,0.830755964357574
+contamination,0.05,6_cardio,43,CRSOD,0.9388617418798504
+contamination,0.05,6_cardio,43,ECOD,0.9365909744179362
+contamination,0.05,6_cardio,43,IForest,0.9339752802529462
+contamination,0.05,6_cardio,43,KNN,0.7810577752227651
+contamination,0.05,6_cardio,43,LOF,0.6818051164127622
+contamination,0.1,6_cardio,43,CRSOD,0.9123886174187985
+contamination,0.1,6_cardio,43,ECOD,0.9274216728945099
+contamination,0.1,6_cardio,43,IForest,0.909313020983041
+contamination,0.1,6_cardio,43,KNN,0.7021270480022995
+contamination,0.1,6_cardio,43,LOF,0.5843920666858292
+contamination,0.15,6_cardio,43,CRSOD,0.8860304685254384
+contamination,0.15,6_cardio,43,ECOD,0.9170163840183961
+contamination,0.15,6_cardio,43,IForest,0.8913193446392641
+contamination,0.15,6_cardio,43,KNN,0.5723196320781834
+contamination,0.15,6_cardio,43,LOF,0.5091405576315033
+contamination,0.0,6_cardio,44,CRSOD,0.9707962058062661
+contamination,0.0,6_cardio,44,ECOD,0.9544409313020983
+contamination,0.0,6_cardio,44,IForest,0.9438056912906008
+contamination,0.0,6_cardio,44,KNN,0.9159816039091693
+contamination,0.0,6_cardio,44,LOF,0.9140270192584076
+contamination,0.02,6_cardio,44,CRSOD,0.9565392354124749
+contamination,0.02,6_cardio,44,ECOD,0.9503305547571141
+contamination,0.02,6_cardio,44,IForest,0.9461339465363611
+contamination,0.02,6_cardio,44,KNN,0.8672032193158954
+contamination,0.02,6_cardio,44,LOF,0.889795918367347
+contamination,0.05,6_cardio,44,CRSOD,0.9378557056625467
+contamination,0.05,6_cardio,44,ECOD,0.9442655935613682
+contamination,0.05,6_cardio,44,IForest,0.93759701063524
+contamination,0.05,6_cardio,44,KNN,0.8052026444380569
+contamination,0.05,6_cardio,44,LOF,0.7265306122448979
+contamination,0.1,6_cardio,44,CRSOD,0.9153779821787871
+contamination,0.1,6_cardio,44,ECOD,0.9346651336590975
+contamination,0.1,6_cardio,44,IForest,0.9160965794768612
+contamination,0.1,6_cardio,44,KNN,0.728226501868353
+contamination,0.1,6_cardio,44,LOF,0.5883587237711987
+contamination,0.15,6_cardio,44,CRSOD,0.8993388904857718
+contamination,0.15,6_cardio,44,ECOD,0.9259844782983616
+contamination,0.15,6_cardio,44,IForest,0.9025294624892211
+contamination,0.15,6_cardio,44,KNN,0.5800517390054613
+contamination,0.15,6_cardio,44,LOF,0.5584363322793906
+contamination,0.0,18_Ionosphere,42,CRSOD,0.9305882352941176
+contamination,0.0,18_Ionosphere,42,ECOD,0.8120588235294118
+contamination,0.0,18_Ionosphere,42,IForest,0.9444117647058824
+contamination,0.0,18_Ionosphere,42,KNN,0.9935294117647059
+contamination,0.0,18_Ionosphere,42,LOF,0.9747058823529412
+contamination,0.02,18_Ionosphere,42,CRSOD,0.9197058823529412
+contamination,0.02,18_Ionosphere,42,ECOD,0.8085294117647058
+contamination,0.02,18_Ionosphere,42,IForest,0.9317647058823529
+contamination,0.02,18_Ionosphere,42,KNN,0.99
+contamination,0.02,18_Ionosphere,42,LOF,0.9611764705882353
+contamination,0.05,18_Ionosphere,42,CRSOD,0.9194117647058824
+contamination,0.05,18_Ionosphere,42,ECOD,0.8108823529411765
+contamination,0.05,18_Ionosphere,42,IForest,0.9373529411764705
+contamination,0.05,18_Ionosphere,42,KNN,0.9923529411764705
+contamination,0.05,18_Ionosphere,42,LOF,0.9635294117647059
+contamination,0.1,18_Ionosphere,42,CRSOD,0.8944117647058824
+contamination,0.1,18_Ionosphere,42,ECOD,0.8026470588235294
+contamination,0.1,18_Ionosphere,42,IForest,0.9235294117647059
+contamination,0.1,18_Ionosphere,42,KNN,0.9911764705882353
+contamination,0.1,18_Ionosphere,42,LOF,0.9552941176470587
+contamination,0.15,18_Ionosphere,42,CRSOD,0.871764705882353
+contamination,0.15,18_Ionosphere,42,ECOD,0.7944117647058824
+contamination,0.15,18_Ionosphere,42,IForest,0.9205882352941176
+contamination,0.15,18_Ionosphere,42,KNN,0.985
+contamination,0.15,18_Ionosphere,42,LOF,0.9538235294117646
+contamination,0.0,18_Ionosphere,43,CRSOD,0.9144117647058824
+contamination,0.0,18_Ionosphere,43,ECOD,0.7891176470588236
+contamination,0.0,18_Ionosphere,43,IForest,0.9408823529411765
+contamination,0.0,18_Ionosphere,43,KNN,0.9782352941176471
+contamination,0.0,18_Ionosphere,43,LOF,0.9526470588235294
+contamination,0.02,18_Ionosphere,43,CRSOD,0.9058823529411765
+contamination,0.02,18_Ionosphere,43,ECOD,0.7858823529411764
+contamination,0.02,18_Ionosphere,43,IForest,0.9376470588235294
+contamination,0.02,18_Ionosphere,43,KNN,0.9788235294117646
+contamination,0.02,18_Ionosphere,43,LOF,0.9479411764705883
+contamination,0.05,18_Ionosphere,43,CRSOD,0.8941176470588236
+contamination,0.05,18_Ionosphere,43,ECOD,0.7858823529411765
+contamination,0.05,18_Ionosphere,43,IForest,0.9261764705882353
+contamination,0.05,18_Ionosphere,43,KNN,0.9782352941176471
+contamination,0.05,18_Ionosphere,43,LOF,0.9476470588235294
+contamination,0.1,18_Ionosphere,43,CRSOD,0.8723529411764706
+contamination,0.1,18_Ionosphere,43,ECOD,0.7761764705882355
+contamination,0.1,18_Ionosphere,43,IForest,0.9111764705882353
+contamination,0.1,18_Ionosphere,43,KNN,0.9738235294117648
+contamination,0.1,18_Ionosphere,43,LOF,0.9352941176470588
+contamination,0.15,18_Ionosphere,43,CRSOD,0.8544117647058824
+contamination,0.15,18_Ionosphere,43,ECOD,0.775
+contamination,0.15,18_Ionosphere,43,IForest,0.9029411764705882
+contamination,0.15,18_Ionosphere,43,KNN,0.9738235294117648
+contamination,0.15,18_Ionosphere,43,LOF,0.9302941176470588
+contamination,0.0,18_Ionosphere,44,CRSOD,0.9244117647058823
+contamination,0.0,18_Ionosphere,44,ECOD,0.7944117647058824
+contamination,0.0,18_Ionosphere,44,IForest,0.9305882352941177
+contamination,0.0,18_Ionosphere,44,KNN,0.9858823529411764
+contamination,0.0,18_Ionosphere,44,LOF,0.9711764705882353
+contamination,0.02,18_Ionosphere,44,CRSOD,0.9179411764705883
+contamination,0.02,18_Ionosphere,44,ECOD,0.7926470588235295
+contamination,0.02,18_Ionosphere,44,IForest,0.9344117647058823
+contamination,0.02,18_Ionosphere,44,KNN,0.9826470588235294
+contamination,0.02,18_Ionosphere,44,LOF,0.9688235294117646
+contamination,0.05,18_Ionosphere,44,CRSOD,0.9144117647058824
+contamination,0.05,18_Ionosphere,44,ECOD,0.7944117647058824
+contamination,0.05,18_Ionosphere,44,IForest,0.918235294117647
+contamination,0.05,18_Ionosphere,44,KNN,0.9847058823529412
+contamination,0.05,18_Ionosphere,44,LOF,0.97
+contamination,0.1,18_Ionosphere,44,CRSOD,0.8935294117647059
+contamination,0.1,18_Ionosphere,44,ECOD,0.7876470588235294
+contamination,0.1,18_Ionosphere,44,IForest,0.9188235294117647
+contamination,0.1,18_Ionosphere,44,KNN,0.9782352941176471
+contamination,0.1,18_Ionosphere,44,LOF,0.9644117647058823
+contamination,0.15,18_Ionosphere,44,CRSOD,0.865
+contamination,0.15,18_Ionosphere,44,ECOD,0.7726470588235295
+contamination,0.15,18_Ionosphere,44,IForest,0.8929411764705882
+contamination,0.15,18_Ionosphere,44,KNN,0.965
+contamination,0.15,18_Ionosphere,44,LOF,0.956764705882353
+contamination,0.0,20_letter,42,CRSOD,0.7373888888888889
+contamination,0.0,20_letter,42,ECOD,0.5766666666666667
+contamination,0.0,20_letter,42,IForest,0.6074999999999999
+contamination,0.0,20_letter,42,KNN,0.8776111111111111
+contamination,0.0,20_letter,42,LOF,0.8969444444444445
+contamination,0.02,20_letter,42,CRSOD,0.7248333333333333
+contamination,0.02,20_letter,42,ECOD,0.5743333333333334
+contamination,0.02,20_letter,42,IForest,0.6093333333333333
+contamination,0.02,20_letter,42,KNN,0.8733333333333333
+contamination,0.02,20_letter,42,LOF,0.8920555555555556
+contamination,0.05,20_letter,42,CRSOD,0.6885555555555556
+contamination,0.05,20_letter,42,ECOD,0.5696111111111111
+contamination,0.05,20_letter,42,IForest,0.6117777777777778
+contamination,0.05,20_letter,42,KNN,0.8676111111111111
+contamination,0.05,20_letter,42,LOF,0.8837777777777778
+contamination,0.1,20_letter,42,CRSOD,0.66
+contamination,0.1,20_letter,42,ECOD,0.5638333333333334
+contamination,0.1,20_letter,42,IForest,0.6243333333333333
+contamination,0.1,20_letter,42,KNN,0.8608333333333333
+contamination,0.1,20_letter,42,LOF,0.8707777777777777
+contamination,0.15,20_letter,42,CRSOD,0.6518888888888889
+contamination,0.15,20_letter,42,ECOD,0.5571666666666667
+contamination,0.15,20_letter,42,IForest,0.6073333333333334
+contamination,0.15,20_letter,42,KNN,0.8545
+contamination,0.15,20_letter,42,LOF,0.8588888888888888
+contamination,0.0,20_letter,43,CRSOD,0.7335555555555555
+contamination,0.0,20_letter,43,ECOD,0.5566666666666666
+contamination,0.0,20_letter,43,IForest,0.6473333333333333
+contamination,0.0,20_letter,43,KNN,0.8691111111111112
+contamination,0.0,20_letter,43,LOF,0.857
+contamination,0.02,20_letter,43,CRSOD,0.7040555555555555
+contamination,0.02,20_letter,43,ECOD,0.5542222222222222
+contamination,0.02,20_letter,43,IForest,0.6189444444444445
+contamination,0.02,20_letter,43,KNN,0.8689444444444444
+contamination,0.02,20_letter,43,LOF,0.8553888888888889
+contamination,0.05,20_letter,43,CRSOD,0.6833888888888889
+contamination,0.05,20_letter,43,ECOD,0.5512222222222223
+contamination,0.05,20_letter,43,IForest,0.6251666666666666
+contamination,0.05,20_letter,43,KNN,0.8681111111111111
+contamination,0.05,20_letter,43,LOF,0.8488333333333333
+contamination,0.1,20_letter,43,CRSOD,0.6693333333333333
+contamination,0.1,20_letter,43,ECOD,0.5458888888888889
+contamination,0.1,20_letter,43,IForest,0.6331666666666667
+contamination,0.1,20_letter,43,KNN,0.8594999999999999
+contamination,0.1,20_letter,43,LOF,0.8317222222222223
+contamination,0.15,20_letter,43,CRSOD,0.643111111111111
+contamination,0.15,20_letter,43,ECOD,0.5405
+contamination,0.15,20_letter,43,IForest,0.6193888888888888
+contamination,0.15,20_letter,43,KNN,0.849388888888889
+contamination,0.15,20_letter,43,LOF,0.8245555555555555
+contamination,0.0,20_letter,44,CRSOD,0.7521666666666668
+contamination,0.0,20_letter,44,ECOD,0.6017222222222223
+contamination,0.0,20_letter,44,IForest,0.659
+contamination,0.0,20_letter,44,KNN,0.8730555555555556
+contamination,0.0,20_letter,44,LOF,0.8767222222222222
+contamination,0.02,20_letter,44,CRSOD,0.743
+contamination,0.02,20_letter,44,ECOD,0.6
+contamination,0.02,20_letter,44,IForest,0.6513333333333333
+contamination,0.02,20_letter,44,KNN,0.8684444444444445
+contamination,0.02,20_letter,44,LOF,0.8723333333333334
+contamination,0.05,20_letter,44,CRSOD,0.7103333333333333
+contamination,0.05,20_letter,44,ECOD,0.5982777777777778
+contamination,0.05,20_letter,44,IForest,0.6556111111111111
+contamination,0.05,20_letter,44,KNN,0.8632222222222222
+contamination,0.05,20_letter,44,LOF,0.8655
+contamination,0.1,20_letter,44,CRSOD,0.6998888888888889
+contamination,0.1,20_letter,44,ECOD,0.5926666666666667
+contamination,0.1,20_letter,44,IForest,0.6789444444444445
+contamination,0.1,20_letter,44,KNN,0.8616666666666667
+contamination,0.1,20_letter,44,LOF,0.8617777777777778
+contamination,0.15,20_letter,44,CRSOD,0.6816666666666665
+contamination,0.15,20_letter,44,ECOD,0.5898333333333333
+contamination,0.15,20_letter,44,IForest,0.654
+contamination,0.15,20_letter,44,KNN,0.8368333333333334
+contamination,0.15,20_letter,44,LOF,0.8375
+contamination,0.0,27_PageBlocks,42,CRSOD,0.9769490731446162
+contamination,0.0,27_PageBlocks,42,ECOD,0.9118751254768119
+contamination,0.0,27_PageBlocks,42,IForest,0.9253295857592183
+contamination,0.0,27_PageBlocks,42,KNN,0.9629124004550625
+contamination,0.0,27_PageBlocks,42,LOF,0.961921970153249
+contamination,0.02,27_PageBlocks,42,CRSOD,0.9749213678645521
+contamination,0.02,27_PageBlocks,42,ECOD,0.9082848156327378
+contamination,0.02,27_PageBlocks,42,IForest,0.9284982935153583
+contamination,0.02,27_PageBlocks,42,KNN,0.9546309308706418
+contamination,0.02,27_PageBlocks,42,LOF,0.9421167101652949
+contamination,0.05,27_PageBlocks,42,CRSOD,0.9708960717392758
+contamination,0.05,27_PageBlocks,42,ECOD,0.90403198822191
+contamination,0.05,27_PageBlocks,42,IForest,0.9095328916549555
+contamination,0.05,27_PageBlocks,42,KNN,0.9378873050926857
+contamination,0.05,27_PageBlocks,42,LOF,0.8732316134644984
+contamination,0.1,27_PageBlocks,42,CRSOD,0.9598808806799171
+contamination,0.1,27_PageBlocks,42,ECOD,0.898383858662919
+contamination,0.1,27_PageBlocks,42,IForest,0.9070768921903233
+contamination,0.1,27_PageBlocks,42,KNN,0.8926520778960048
+contamination,0.1,27_PageBlocks,42,LOF,0.8075051863748912
+contamination,0.15,27_PageBlocks,42,CRSOD,0.9472060496553569
+contamination,0.15,27_PageBlocks,42,ECOD,0.889684133038881
+contamination,0.15,27_PageBlocks,42,IForest,0.8928963394231414
+contamination,0.15,27_PageBlocks,42,KNN,0.8556581677039417
+contamination,0.15,27_PageBlocks,42,LOF,0.7976945727096301
+contamination,0.0,27_PageBlocks,43,CRSOD,0.9816000803051597
+contamination,0.0,27_PageBlocks,43,ECOD,0.9302047781569965
+contamination,0.0,27_PageBlocks,43,IForest,0.9253228936625844
+contamination,0.0,27_PageBlocks,43,KNN,0.9680117780900757
+contamination,0.0,27_PageBlocks,43,LOF,0.9643010105065918
+contamination,0.02,27_PageBlocks,43,CRSOD,0.9801512413839255
+contamination,0.02,27_PageBlocks,43,ECOD,0.9275680920832496
+contamination,0.02,27_PageBlocks,43,IForest,0.9159773807133774
+contamination,0.02,27_PageBlocks,43,KNN,0.9620691962791943
+contamination,0.02,27_PageBlocks,43,LOF,0.9455631399317406
+contamination,0.05,27_PageBlocks,43,CRSOD,0.9780699993307903
+contamination,0.05,27_PageBlocks,43,ECOD,0.9234825670882687
+contamination,0.05,27_PageBlocks,43,IForest,0.9103493274442883
+contamination,0.05,27_PageBlocks,43,KNN,0.9468982132101987
+contamination,0.05,27_PageBlocks,43,LOF,0.8889011577327177
+contamination,0.1,27_PageBlocks,43,CRSOD,0.9673894131031252
+contamination,0.1,27_PageBlocks,43,ECOD,0.9178511677708625
+contamination,0.1,27_PageBlocks,43,IForest,0.8996720872649402
+contamination,0.1,27_PageBlocks,43,KNN,0.9024593455129492
+contamination,0.1,27_PageBlocks,43,LOF,0.7888442749113297
+contamination,0.15,27_PageBlocks,43,CRSOD,0.9586194204644315
+contamination,0.15,27_PageBlocks,43,ECOD,0.9107976979187579
+contamination,0.15,27_PageBlocks,43,IForest,0.8877835775948605
+contamination,0.15,27_PageBlocks,43,KNN,0.861607441611457
+contamination,0.15,27_PageBlocks,43,LOF,0.7657163889446563
+contamination,0.0,27_PageBlocks,44,CRSOD,0.9785719065783309
+contamination,0.0,27_PageBlocks,44,ECOD,0.925771264137054
+contamination,0.0,27_PageBlocks,44,IForest,0.9215351669678109
+contamination,0.0,27_PageBlocks,44,KNN,0.9645753864685807
+contamination,0.0,27_PageBlocks,44,LOF,0.9669075821454861
+contamination,0.02,27_PageBlocks,44,CRSOD,0.977497825068594
+contamination,0.02,27_PageBlocks,44,ECOD,0.9232818041892525
+contamination,0.02,27_PageBlocks,44,IForest,0.9238037877266948
+contamination,0.02,27_PageBlocks,44,KNN,0.956334069463963
+contamination,0.02,27_PageBlocks,44,LOF,0.9490597604229405
+contamination,0.05,27_PageBlocks,44,CRSOD,0.9738104798233286
+contamination,0.05,27_PageBlocks,44,ECOD,0.9186107207388076
+contamination,0.05,27_PageBlocks,44,IForest,0.9113230275045172
+contamination,0.05,27_PageBlocks,44,KNN,0.9360570166633205
+contamination,0.05,27_PageBlocks,44,LOF,0.8695743826540855
+contamination,0.1,27_PageBlocks,44,CRSOD,0.9630027437596199
+contamination,0.1,27_PageBlocks,44,ECOD,0.9109348858997524
+contamination,0.1,27_PageBlocks,44,IForest,0.892267282339557
+contamination,0.1,27_PageBlocks,44,KNN,0.8857291039282608
+contamination,0.1,27_PageBlocks,44,LOF,0.7687077561399988
+contamination,0.15,27_PageBlocks,44,CRSOD,0.952740413571572
+contamination,0.15,27_PageBlocks,44,ECOD,0.9032657431573312
+contamination,0.15,27_PageBlocks,44,IForest,0.8752593187445626
+contamination,0.15,27_PageBlocks,44,KNN,0.8090878672288027
+contamination,0.15,27_PageBlocks,44,LOF,0.7030950946931673
+contamination,0.0,28_pendigits,42,CRSOD,0.9668694468902586
+contamination,0.0,28_pendigits,42,ECOD,0.94085487873209
+contamination,0.0,28_pendigits,42,IForest,0.9603618026094614
+contamination,0.0,28_pendigits,42,KNN,0.999375650364204
+contamination,0.0,28_pendigits,42,LOF,0.9982950452253262
+contamination,0.02,28_pendigits,42,CRSOD,0.9321219883134555
+contamination,0.02,28_pendigits,42,ECOD,0.9345953734091093
+contamination,0.02,28_pendigits,42,IForest,0.9567357720323382
+contamination,0.02,28_pendigits,42,KNN,0.7736252301288722
+contamination,0.02,28_pendigits,42,LOF,0.4310413831745778
+contamination,0.05,28_pendigits,42,CRSOD,0.8806531657728329
+contamination,0.05,28_pendigits,42,ECOD,0.9227807572240454
+contamination,0.05,28_pendigits,42,IForest,0.9233330665172497
+contamination,0.05,28_pendigits,42,KNN,0.5979108300648364
+contamination,0.05,28_pendigits,42,LOF,0.47488993836548465
+contamination,0.1,28_pendigits,42,CRSOD,0.8133274633794925
+contamination,0.1,28_pendigits,42,ECOD,0.8966621307932442
+contamination,0.1,28_pendigits,42,IForest,0.7546065796846234
+contamination,0.1,28_pendigits,42,KNN,0.44356039382053947
+contamination,0.1,28_pendigits,42,LOF,0.6111422396542063
+contamination,0.15,28_pendigits,42,CRSOD,0.7633874969983191
+contamination,0.15,28_pendigits,42,ECOD,0.8600016008965019
+contamination,0.15,28_pendigits,42,IForest,0.6246297926839031
+contamination,0.15,28_pendigits,42,KNN,0.39994396862242854
+contamination,0.15,28_pendigits,42,LOF,0.6875850476266709
+contamination,0.0,28_pendigits,43,CRSOD,0.9543824541743375
+contamination,0.0,28_pendigits,43,ECOD,0.9381973905387015
+contamination,0.0,28_pendigits,43,IForest,0.967197630673177
+contamination,0.0,28_pendigits,43,KNN,0.9993996638117345
+contamination,0.0,28_pendigits,43,LOF,0.9913071319939166
+contamination,0.02,28_pendigits,43,CRSOD,0.9240934923557192
+contamination,0.02,28_pendigits,43,ECOD,0.9323381093412311
+contamination,0.02,28_pendigits,43,IForest,0.9528455935323781
+contamination,0.02,28_pendigits,43,KNN,0.8113503561994717
+contamination,0.02,28_pendigits,43,LOF,0.46681341551268707
+contamination,0.05,28_pendigits,43,CRSOD,0.8763067317697911
+contamination,0.05,28_pendigits,43,ECOD,0.920811654526535
+contamination,0.05,28_pendigits,43,IForest,0.9174657808372688
+contamination,0.05,28_pendigits,43,KNN,0.5954294404866726
+contamination,0.05,28_pendigits,43,LOF,0.589650204114304
+contamination,0.1,28_pendigits,43,CRSOD,0.8097334507324102
+contamination,0.1,28_pendigits,43,ECOD,0.8954214360041624
+contamination,0.1,28_pendigits,43,IForest,0.8176178660049627
+contamination,0.1,28_pendigits,43,KNN,0.4780437044745057
+contamination,0.1,28_pendigits,43,LOF,0.7613223405106859
+contamination,0.15,28_pendigits,43,CRSOD,0.7584407268070119
+contamination,0.15,28_pendigits,43,ECOD,0.8606819819098694
+contamination,0.15,28_pendigits,43,IForest,0.7339870327383334
+contamination,0.15,28_pendigits,43,KNN,0.44600176098615224
+contamination,0.15,28_pendigits,43,LOF,0.7608260625950533
+contamination,0.0,28_pendigits,44,CRSOD,0.9521572080365004
+contamination,0.0,28_pendigits,44,ECOD,0.9325222124389658
+contamination,0.0,28_pendigits,44,IForest,0.9679980789241976
+contamination,0.0,28_pendigits,44,KNN,0.998639237973265
+contamination,0.0,28_pendigits,44,LOF,0.9944208756903867
+contamination,0.02,28_pendigits,44,CRSOD,0.9168734491315136
+contamination,0.02,28_pendigits,44,ECOD,0.9264308012486993
+contamination,0.02,28_pendigits,44,IForest,0.9548707276074602
+contamination,0.02,28_pendigits,44,KNN,0.8089810293764508
+contamination,0.02,28_pendigits,44,LOF,0.4473385095653566
+contamination,0.05,28_pendigits,44,CRSOD,0.8711998719282799
+contamination,0.05,28_pendigits,44,ECOD,0.9156087408949012
+contamination,0.05,28_pendigits,44,IForest,0.9213479548547185
+contamination,0.05,28_pendigits,44,KNN,0.6224605779236372
+contamination,0.05,28_pendigits,44,LOF,0.5770271351957096
+contamination,0.1,28_pendigits,44,CRSOD,0.8014247978868165
+contamination,0.1,28_pendigits,44,ECOD,0.8929160329784679
+contamination,0.1,28_pendigits,44,IForest,0.8049147522612662
+contamination,0.1,28_pendigits,44,KNN,0.4631473625230129
+contamination,0.1,28_pendigits,44,LOF,0.7177939646201873
+contamination,0.15,28_pendigits,44,CRSOD,0.7432322100376211
+contamination,0.15,28_pendigits,44,ECOD,0.8582806371568079
+contamination,0.15,28_pendigits,44,IForest,0.6478347874809893
+contamination,0.15,28_pendigits,44,KNN,0.4427679500520291
+contamination,0.15,28_pendigits,44,LOF,0.7353557992475787
+contamination,0.0,40_vowels,42,CRSOD,0.796563981042654
+contamination,0.0,40_vowels,42,ECOD,0.6091232227488153
+contamination,0.0,40_vowels,42,IForest,0.7734597156398104
+contamination,0.0,40_vowels,42,KNN,0.9804502369668247
+contamination,0.0,40_vowels,42,LOF,0.9701421800947867
+contamination,0.02,40_vowels,42,CRSOD,0.7623222748815166
+contamination,0.02,40_vowels,42,ECOD,0.593127962085308
+contamination,0.02,40_vowels,42,IForest,0.7110189573459715
+contamination,0.02,40_vowels,42,KNN,0.9760663507109005
+contamination,0.02,40_vowels,42,LOF,0.9541469194312795
+contamination,0.05,40_vowels,42,CRSOD,0.728436018957346
+contamination,0.05,40_vowels,42,ECOD,0.5687203791469195
+contamination,0.05,40_vowels,42,IForest,0.6824644549763033
+contamination,0.05,40_vowels,42,KNN,0.9104265402843602
+contamination,0.05,40_vowels,42,LOF,0.9088862559241706
+contamination,0.1,40_vowels,42,CRSOD,0.675
+contamination,0.1,40_vowels,42,ECOD,0.531042654028436
+contamination,0.1,40_vowels,42,IForest,0.6342417061611374
+contamination,0.1,40_vowels,42,KNN,0.8662322274881517
+contamination,0.1,40_vowels,42,LOF,0.7962085308056872
+contamination,0.15,40_vowels,42,CRSOD,0.6257109004739336
+contamination,0.15,40_vowels,42,ECOD,0.4994075829383886
+contamination,0.15,40_vowels,42,IForest,0.5513033175355451
+contamination,0.15,40_vowels,42,KNN,0.7484597156398105
+contamination,0.15,40_vowels,42,LOF,0.7837677725118483
+contamination,0.0,40_vowels,43,CRSOD,0.7825829383886256
+contamination,0.0,40_vowels,43,ECOD,0.6015402843601896
+contamination,0.0,40_vowels,43,IForest,0.7501184834123222
+contamination,0.0,40_vowels,43,KNN,0.9657582938388626
+contamination,0.0,40_vowels,43,LOF,0.9457345971563981
+contamination,0.02,40_vowels,43,CRSOD,0.7523696682464455
+contamination,0.02,40_vowels,43,ECOD,0.5808056872037914
+contamination,0.02,40_vowels,43,IForest,0.7883886255924171
+contamination,0.02,40_vowels,43,KNN,0.9606635071090047
+contamination,0.02,40_vowels,43,LOF,0.9309241706161138
+contamination,0.05,40_vowels,43,CRSOD,0.7214454976303317
+contamination,0.05,40_vowels,43,ECOD,0.5543838862559242
+contamination,0.05,40_vowels,43,IForest,0.7354265402843603
+contamination,0.05,40_vowels,43,KNN,0.9507109004739337
+contamination,0.05,40_vowels,43,LOF,0.9046208530805687
+contamination,0.1,40_vowels,43,CRSOD,0.6622037914691944
+contamination,0.1,40_vowels,43,ECOD,0.5212085308056872
+contamination,0.1,40_vowels,43,IForest,0.675
+contamination,0.1,40_vowels,43,KNN,0.8697867298578199
+contamination,0.1,40_vowels,43,LOF,0.828909952606635
+contamination,0.15,40_vowels,43,CRSOD,0.5966824644549764
+contamination,0.15,40_vowels,43,ECOD,0.48779620853080574
+contamination,0.15,40_vowels,43,IForest,0.6757109004739336
+contamination,0.15,40_vowels,43,KNN,0.8489336492890995
+contamination,0.15,40_vowels,43,LOF,0.6933649289099526
+contamination,0.0,40_vowels,44,CRSOD,0.7270142180094787
+contamination,0.0,40_vowels,44,ECOD,0.5361374407582938
+contamination,0.0,40_vowels,44,IForest,0.67239336492891
+contamination,0.0,40_vowels,44,KNN,0.9700236966824645
+contamination,0.0,40_vowels,44,LOF,0.972867298578199
+contamination,0.02,40_vowels,44,CRSOD,0.6919431279620853
+contamination,0.02,40_vowels,44,ECOD,0.5214454976303318
+contamination,0.02,40_vowels,44,IForest,0.6662322274881517
+contamination,0.02,40_vowels,44,KNN,0.9672985781990522
+contamination,0.02,40_vowels,44,LOF,0.9614928909952607
+contamination,0.05,40_vowels,44,CRSOD,0.643957345971564
+contamination,0.05,40_vowels,44,ECOD,0.4976303317535545
+contamination,0.05,40_vowels,44,IForest,0.6472748815165877
+contamination,0.05,40_vowels,44,KNN,0.9252369668246446
+contamination,0.05,40_vowels,44,LOF,0.9286729857819906
+contamination,0.1,40_vowels,44,CRSOD,0.5945497630331753
+contamination,0.1,40_vowels,44,ECOD,0.46291469194312795
+contamination,0.1,40_vowels,44,IForest,0.57239336492891
+contamination,0.1,40_vowels,44,KNN,0.79478672985782
+contamination,0.1,40_vowels,44,LOF,0.8004739336492891
+contamination,0.15,40_vowels,44,CRSOD,0.5568720379146919
+contamination,0.15,40_vowels,44,ECOD,0.4387440758293839
+contamination,0.15,40_vowels,44,IForest,0.5329383886255924
+contamination,0.15,40_vowels,44,KNN,0.774526066350711
+contamination,0.15,40_vowels,44,LOF,0.7317535545023697
+contamination,0.0,44_Wilt,42,CRSOD,0.8512868989816526
+contamination,0.0,44_Wilt,42,ECOD,0.4004640570618313
+contamination,0.0,44_Wilt,42,IForest,0.45234821466935937
+contamination,0.0,44_Wilt,42,KNN,0.6372907088328393
+contamination,0.0,44_Wilt,42,LOF,0.7191953479711826
+contamination,0.02,44_Wilt,42,CRSOD,0.8285137283547459
+contamination,0.02,44_Wilt,42,ECOD,0.3969191767283977
+contamination,0.02,44_Wilt,42,IForest,0.429145361577794
+contamination,0.02,44_Wilt,42,KNN,0.612175768773543
+contamination,0.02,44_Wilt,42,LOF,0.6937151778169265
+contamination,0.05,44_Wilt,42,CRSOD,0.765078273822312
+contamination,0.05,44_Wilt,42,ECOD,0.3914192411807674
+contamination,0.05,44_Wilt,42,IForest,0.3670777295578567
+contamination,0.05,44_Wilt,42,KNN,0.5725447227831966
+contamination,0.05,44_Wilt,42,LOF,0.6407711367965739
+contamination,0.1,44_Wilt,42,CRSOD,0.6699179306492502
+contamination,0.1,44_Wilt,42,ECOD,0.38220255231384015
+contamination,0.1,44_Wilt,42,IForest,0.37180423666910156
+contamination,0.1,44_Wilt,42,KNN,0.5097967601942165
+contamination,0.1,44_Wilt,42,LOF,0.5634354545324338
+contamination,0.15,44_Wilt,42,CRSOD,0.5874260588092066
+contamination,0.15,44_Wilt,42,ECOD,0.37254901960784315
+contamination,0.15,44_Wilt,42,IForest,0.37257050373107603
+contamination,0.15,44_Wilt,42,KNN,0.47164095733253125
+contamination,0.15,44_Wilt,42,LOF,0.5866669531216431
+contamination,0.0,44_Wilt,43,CRSOD,0.8638193042008623
+contamination,0.0,44_Wilt,43,ECOD,0.4237456852719174
+contamination,0.0,44_Wilt,43,IForest,0.4844383334049471
+contamination,0.0,44_Wilt,43,KNN,0.6754894799409903
+contamination,0.0,44_Wilt,43,LOF,0.7896561108007849
+contamination,0.02,44_Wilt,43,CRSOD,0.8398143771752674
+contamination,0.02,44_Wilt,43,ECOD,0.42002177057820944
+contamination,0.02,44_Wilt,43,IForest,0.4712972113608044
+contamination,0.02,44_Wilt,43,KNN,0.6541915524427447
+contamination,0.02,44_Wilt,43,LOF,0.7635887079448287
+contamination,0.05,44_Wilt,43,CRSOD,0.784657471461923
+contamination,0.05,44_Wilt,43,ECOD,0.4149658402440596
+contamination,0.05,44_Wilt,43,IForest,0.4767398559131468
+contamination,0.05,44_Wilt,43,KNN,0.5930907059682894
+contamination,0.05,44_Wilt,43,LOF,0.7093054899096235
+contamination,0.1,44_Wilt,43,CRSOD,0.685809020467208
+contamination,0.1,44_Wilt,43,ECOD,0.4049542388175138
+contamination,0.1,44_Wilt,43,IForest,0.47492086681275875
+contamination,0.1,44_Wilt,43,KNN,0.5396668528624013
+contamination,0.1,44_Wilt,43,LOF,0.6443733081252954
+contamination,0.15,44_Wilt,43,CRSOD,0.6084303699566022
+contamination,0.15,44_Wilt,43,ECOD,0.3948925077700912
+contamination,0.15,44_Wilt,43,IForest,0.3957948409458743
+contamination,0.15,44_Wilt,43,KNN,0.4584067374210458
+contamination,0.15,44_Wilt,43,LOF,0.5688924218335982
+contamination,0.0,44_Wilt,44,CRSOD,0.8705223506495366
+contamination,0.0,44_Wilt,44,ECOD,0.40152394047465595
+contamination,0.0,44_Wilt,44,IForest,0.4127028459301909
+contamination,0.0,44_Wilt,44,KNN,0.6613457654793107
+contamination,0.0,44_Wilt,44,LOF,0.7665033873300964
+contamination,0.02,44_Wilt,44,CRSOD,0.8507569572752403
+contamination,0.02,44_Wilt,44,ECOD,0.3969263381028087
+contamination,0.02,44_Wilt,44,IForest,0.4338503845658058
+contamination,0.02,44_Wilt,44,KNN,0.630852633237371
+contamination,0.02,44_Wilt,44,LOF,0.7389106117246023
+contamination,0.05,44_Wilt,44,CRSOD,0.7806327790429539
+contamination,0.05,44_Wilt,44,ECOD,0.3920207966312895
+contamination,0.05,44_Wilt,44,IForest,0.4477004826766353
+contamination,0.05,44_Wilt,44,KNN,0.5728311777596357
+contamination,0.05,44_Wilt,44,LOF,0.6846488778126298
+contamination,0.1,44_Wilt,44,CRSOD,0.6814549048253341
+contamination,0.1,44_Wilt,44,ECOD,0.3802260129764104
+contamination,0.1,44_Wilt,44,IForest,0.40856357152064626
+contamination,0.1,44_Wilt,44,KNN,0.5205459831850928
+contamination,0.1,44_Wilt,44,LOF,0.608752631805096
+contamination,0.15,44_Wilt,44,CRSOD,0.5934058064423724
+contamination,0.15,44_Wilt,44,ECOD,0.3693765307437803
+contamination,0.15,44_Wilt,44,IForest,0.343087125281084
+contamination,0.15,44_Wilt,44,KNN,0.4719560578066143
+contamination,0.15,44_Wilt,44,LOF,0.5593606324925879
+missingness,0.0,6_cardio,42,CRSOD (Native NaN),0.9256292471812004
+missingness,0.0,6_cardio,42,ECOD (Med-Imp),0.9428267719524696
+missingness,0.0,6_cardio,42,IForest (Med-Imp),0.945522189742227
+missingness,0.0,6_cardio,42,KNN (Med-Imp),0.7346721840476823
+missingness,0.05,6_cardio,42,CRSOD (Native NaN),0.9277172468774914
+missingness,0.05,6_cardio,42,ECOD (Med-Imp),0.9413461903496451
+missingness,0.05,6_cardio,42,IForest (Med-Imp),0.9443073535552939
+missingness,0.05,6_cardio,42,KNN (Med-Imp),0.7496678182301354
+missingness,0.1,6_cardio,42,CRSOD (Native NaN),0.9154929577464789
+missingness,0.1,6_cardio,42,ECOD (Med-Imp),0.9286663376485327
+missingness,0.1,6_cardio,42,IForest (Med-Imp),0.9372461182187464
+missingness,0.1,6_cardio,42,KNN (Med-Imp),0.7900231578148135
+missingness,0.2,6_cardio,42,CRSOD (Native NaN),0.9203902661250523
+missingness,0.2,6_cardio,42,ECOD (Med-Imp),0.9306404464522986
+missingness,0.2,6_cardio,42,IForest (Med-Imp),0.9448768080179188
+missingness,0.2,6_cardio,42,KNN (Med-Imp),0.8195208989787782
+missingness,0.0,6_cardio,43,CRSOD (Native NaN),0.9156827759006871
+missingness,0.0,6_cardio,43,ECOD (Med-Imp),0.9452564443263354
+missingness,0.0,6_cardio,43,IForest (Med-Imp),0.9170494666109867
+missingness,0.0,6_cardio,43,KNN (Med-Imp),0.7452640370525037
+missingness,0.05,6_cardio,43,CRSOD (Native NaN),0.9200485934474774
+missingness,0.05,6_cardio,43,ECOD (Med-Imp),0.9462814623590601
+missingness,0.05,6_cardio,43,IForest (Med-Imp),0.9217949204661934
+missingness,0.05,6_cardio,43,KNN (Med-Imp),0.7536160358376676
+missingness,0.1,6_cardio,43,CRSOD (Native NaN),0.9149614669146957
+missingness,0.1,6_cardio,43,ECOD (Med-Imp),0.9345886640598308
+missingness,0.1,6_cardio,43,IForest (Med-Imp),0.9070270680687901
+missingness,0.1,6_cardio,43,KNN (Med-Imp),0.7675866519873962
+missingness,0.2,6_cardio,43,CRSOD (Native NaN),0.9093048859192894
+missingness,0.2,6_cardio,43,ECOD (Med-Imp),0.9320071371625982
+missingness,0.2,6_cardio,43,IForest (Med-Imp),0.9253255381344672
+missingness,0.2,6_cardio,43,KNN (Med-Imp),0.8410083140351543
+missingness,0.0,6_cardio,44,CRSOD (Native NaN),0.909342849550131
+missingness,0.0,6_cardio,44,ECOD (Med-Imp),0.9235032838540679
+missingness,0.0,6_cardio,44,IForest (Med-Imp),0.927982992293383
+missingness,0.0,6_cardio,44,KNN (Med-Imp),0.739303747010364
+missingness,0.05,6_cardio,44,CRSOD (Native NaN),0.907140958961315
+missingness,0.05,6_cardio,44,ECOD (Med-Imp),0.9118104855548385
+missingness,0.05,6_cardio,44,IForest (Med-Imp),0.9078622679473064
+missingness,0.05,6_cardio,44,KNN (Med-Imp),0.7375194563608063
+missingness,0.1,6_cardio,44,CRSOD (Native NaN),0.913404958050188
+missingness,0.1,6_cardio,44,ECOD (Med-Imp),0.9186059754754945
+missingness,0.1,6_cardio,44,IForest (Med-Imp),0.9270718651531833
+missingness,0.1,6_cardio,44,KNN (Med-Imp),0.7965529023195779
+missingness,0.2,6_cardio,44,CRSOD (Native NaN),0.8911962340078204
+missingness,0.2,6_cardio,44,ECOD (Med-Imp),0.9014084507042254
+missingness,0.2,6_cardio,44,IForest (Med-Imp),0.9213393568960935
+missingness,0.2,6_cardio,44,KNN (Med-Imp),0.8454120952127862
+missingness,0.0,18_Ionosphere,42,CRSOD (Native NaN),0.8126934984520124
+missingness,0.0,18_Ionosphere,42,ECOD (Med-Imp),0.7550309597523219
+missingness,0.0,18_Ionosphere,42,IForest (Med-Imp),0.8715170278637772
+missingness,0.0,18_Ionosphere,42,KNN (Med-Imp),0.9357585139318886
+missingness,0.05,18_Ionosphere,42,CRSOD (Native NaN),0.8142414860681114
+missingness,0.05,18_Ionosphere,42,ECOD (Med-Imp),0.7523219814241486
+missingness,0.05,18_Ionosphere,42,IForest (Med-Imp),0.8691950464396285
+missingness,0.05,18_Ionosphere,42,KNN (Med-Imp),0.9322755417956656
+missingness,0.1,18_Ionosphere,42,CRSOD (Native NaN),0.80843653250774
+missingness,0.1,18_Ionosphere,42,ECOD (Med-Imp),0.7519349845201239
+missingness,0.1,18_Ionosphere,42,IForest (Med-Imp),0.8676470588235294
+missingness,0.1,18_Ionosphere,42,KNN (Med-Imp),0.9264705882352942
+missingness,0.2,18_Ionosphere,42,CRSOD (Native NaN),0.8014705882352942
+missingness,0.2,18_Ionosphere,42,ECOD (Med-Imp),0.7221362229102167
+missingness,0.2,18_Ionosphere,42,IForest (Med-Imp),0.8366873065015479
+missingness,0.2,18_Ionosphere,42,KNN (Med-Imp),0.9214396284829721
+missingness,0.0,18_Ionosphere,43,CRSOD (Native NaN),0.7643188854489165
+missingness,0.0,18_Ionosphere,43,ECOD (Med-Imp),0.7159442724458204
+missingness,0.0,18_Ionosphere,43,IForest (Med-Imp),0.8312693498452013
+missingness,0.0,18_Ionosphere,43,KNN (Med-Imp),0.9020897832817337
+missingness,0.05,18_Ionosphere,43,CRSOD (Native NaN),0.7678018575851393
+missingness,0.05,18_Ionosphere,43,ECOD (Med-Imp),0.7209752321981424
+missingness,0.05,18_Ionosphere,43,IForest (Med-Imp),0.8335913312693498
+missingness,0.05,18_Ionosphere,43,KNN (Med-Imp),0.9024767801857585
+missingness,0.1,18_Ionosphere,43,CRSOD (Native NaN),0.7635448916408669
+missingness,0.1,18_Ionosphere,43,ECOD (Med-Imp),0.7236842105263158
+missingness,0.1,18_Ionosphere,43,IForest (Med-Imp),0.8324303405572755
+missingness,0.1,18_Ionosphere,43,KNN (Med-Imp),0.906733746130031
+missingness,0.2,18_Ionosphere,43,CRSOD (Native NaN),0.7461300309597523
+missingness,0.2,18_Ionosphere,43,ECOD (Med-Imp),0.7147832817337462
+missingness,0.2,18_Ionosphere,43,IForest (Med-Imp),0.8169504643962848
+missingness,0.2,18_Ionosphere,43,KNN (Med-Imp),0.8804179566563467
+missingness,0.0,18_Ionosphere,44,CRSOD (Native NaN),0.8138544891640868
+missingness,0.0,18_Ionosphere,44,ECOD (Med-Imp),0.7511609907120742
+missingness,0.0,18_Ionosphere,44,IForest (Med-Imp),0.8614551083591332
+missingness,0.0,18_Ionosphere,44,KNN (Med-Imp),0.9373065015479877
+missingness,0.05,18_Ionosphere,44,CRSOD (Native NaN),0.7999226006191951
+missingness,0.05,18_Ionosphere,44,ECOD (Med-Imp),0.7403250773993808
+missingness,0.05,18_Ionosphere,44,IForest (Med-Imp),0.853328173374613
+missingness,0.05,18_Ionosphere,44,KNN (Med-Imp),0.9330495356037152
+missingness,0.1,18_Ionosphere,44,CRSOD (Native NaN),0.8192724458204335
+missingness,0.1,18_Ionosphere,44,ECOD (Med-Imp),0.7670278637770898
+missingness,0.1,18_Ionosphere,44,IForest (Med-Imp),0.8633900928792569
+missingness,0.1,18_Ionosphere,44,KNN (Med-Imp),0.9303405572755418
+missingness,0.2,18_Ionosphere,44,CRSOD (Native NaN),0.8053405572755418
+missingness,0.2,18_Ionosphere,44,ECOD (Med-Imp),0.7352941176470589
+missingness,0.2,18_Ionosphere,44,IForest (Med-Imp),0.8312693498452012
+missingness,0.2,18_Ionosphere,44,KNN (Med-Imp),0.9001547987616099
+missingness,0.0,20_letter,42,CRSOD (Native NaN),0.692962962962963
+missingness,0.0,20_letter,42,ECOD (Med-Imp),0.5773333333333334
+missingness,0.0,20_letter,42,IForest (Med-Imp),0.6122222222222222
+missingness,0.0,20_letter,42,KNN (Med-Imp),0.8638518518518519
+missingness,0.05,20_letter,42,CRSOD (Native NaN),0.702
+missingness,0.05,20_letter,42,ECOD (Med-Imp),0.5787407407407408
+missingness,0.05,20_letter,42,IForest (Med-Imp),0.6021481481481482
+missingness,0.05,20_letter,42,KNN (Med-Imp),0.8316296296296296
+missingness,0.1,20_letter,42,CRSOD (Native NaN),0.6788888888888889
+missingness,0.1,20_letter,42,ECOD (Med-Imp),0.532074074074074
+missingness,0.1,20_letter,42,IForest (Med-Imp),0.5814074074074074
+missingness,0.1,20_letter,42,KNN (Med-Imp),0.8257777777777777
+missingness,0.2,20_letter,42,CRSOD (Native NaN),0.6982222222222223
+missingness,0.2,20_letter,42,ECOD (Med-Imp),0.6033333333333333
+missingness,0.2,20_letter,42,IForest (Med-Imp),0.5911111111111111
+missingness,0.2,20_letter,42,KNN (Med-Imp),0.8102962962962963
+missingness,0.0,20_letter,43,CRSOD (Native NaN),0.6753333333333333
+missingness,0.0,20_letter,43,ECOD (Med-Imp),0.5433333333333333
+missingness,0.0,20_letter,43,IForest (Med-Imp),0.6043703703703703
+missingness,0.0,20_letter,43,KNN (Med-Imp),0.8741481481481481
+missingness,0.05,20_letter,43,CRSOD (Native NaN),0.6908148148148148
+missingness,0.05,20_letter,43,ECOD (Med-Imp),0.5688148148148149
+missingness,0.05,20_letter,43,IForest (Med-Imp),0.6071111111111112
+missingness,0.05,20_letter,43,KNN (Med-Imp),0.8405185185185184
+missingness,0.1,20_letter,43,CRSOD (Native NaN),0.6646666666666667
+missingness,0.1,20_letter,43,ECOD (Med-Imp),0.533037037037037
+missingness,0.1,20_letter,43,IForest (Med-Imp),0.5836296296296297
+missingness,0.1,20_letter,43,KNN (Med-Imp),0.8467407407407408
+missingness,0.2,20_letter,43,CRSOD (Native NaN),0.6728148148148148
+missingness,0.2,20_letter,43,ECOD (Med-Imp),0.5605925925925925
+missingness,0.2,20_letter,43,IForest (Med-Imp),0.5940740740740741
+missingness,0.2,20_letter,43,KNN (Med-Imp),0.8337777777777777
+missingness,0.0,20_letter,44,CRSOD (Native NaN),0.7306666666666666
+missingness,0.0,20_letter,44,ECOD (Med-Imp),0.5813333333333334
+missingness,0.0,20_letter,44,IForest (Med-Imp),0.6463703703703704
+missingness,0.0,20_letter,44,KNN (Med-Imp),0.8612592592592593
+missingness,0.05,20_letter,44,CRSOD (Native NaN),0.724
+missingness,0.05,20_letter,44,ECOD (Med-Imp),0.5868148148148149
+missingness,0.05,20_letter,44,IForest (Med-Imp),0.6510370370370371
+missingness,0.05,20_letter,44,KNN (Med-Imp),0.8645925925925926
+missingness,0.1,20_letter,44,CRSOD (Native NaN),0.7422962962962963
+missingness,0.1,20_letter,44,ECOD (Med-Imp),0.6088148148148148
+missingness,0.1,20_letter,44,IForest (Med-Imp),0.6455555555555555
+missingness,0.1,20_letter,44,KNN (Med-Imp),0.8057777777777778
+missingness,0.2,20_letter,44,CRSOD (Native NaN),0.7405925925925927
+missingness,0.2,20_letter,44,ECOD (Med-Imp),0.6301481481481481
+missingness,0.2,20_letter,44,IForest (Med-Imp),0.6184444444444445
+missingness,0.2,20_letter,44,KNN (Med-Imp),0.7673333333333333
+missingness,0.0,27_PageBlocks,42,CRSOD (Native NaN),0.9596332731044637
+missingness,0.0,27_PageBlocks,42,ECOD (Med-Imp),0.9123826094715475
+missingness,0.0,27_PageBlocks,42,IForest (Med-Imp),0.8939704209328784
+missingness,0.0,27_PageBlocks,42,KNN (Med-Imp),0.8440072274643646
+missingness,0.05,27_PageBlocks,42,CRSOD (Native NaN),0.9605077070646233
+missingness,0.05,27_PageBlocks,42,ECOD (Med-Imp),0.9058600459523969
+missingness,0.05,27_PageBlocks,42,IForest (Med-Imp),0.8888085837292824
+missingness,0.05,27_PageBlocks,42,KNN (Med-Imp),0.8400588904503781
+missingness,0.1,27_PageBlocks,42,CRSOD (Native NaN),0.9576613352963483
+missingness,0.1,27_PageBlocks,42,ECOD (Med-Imp),0.9045483950121573
+missingness,0.1,27_PageBlocks,42,IForest (Med-Imp),0.8837047446965135
+missingness,0.1,27_PageBlocks,42,KNN (Med-Imp),0.8250641325927414
+missingness,0.2,27_PageBlocks,42,CRSOD (Native NaN),0.9547346583684669
+missingness,0.2,27_PageBlocks,42,ECOD (Med-Imp),0.9009480470231324
+missingness,0.2,27_PageBlocks,42,IForest (Med-Imp),0.8748979455263334
+missingness,0.2,27_PageBlocks,42,KNN (Med-Imp),0.814236320239131
+missingness,0.0,27_PageBlocks,43,CRSOD (Native NaN),0.9655044725512504
+missingness,0.0,27_PageBlocks,43,ECOD (Med-Imp),0.9088224140623258
+missingness,0.0,27_PageBlocks,43,IForest (Med-Imp),0.879435187044101
+missingness,0.0,27_PageBlocks,43,KNN (Med-Imp),0.856980972138571
+missingness,0.05,27_PageBlocks,43,CRSOD (Native NaN),0.9648486470811305
+missingness,0.05,27_PageBlocks,43,ECOD (Med-Imp),0.9017020232438823
+missingness,0.05,27_PageBlocks,43,IForest (Med-Imp),0.8723371032144371
+missingness,0.05,27_PageBlocks,43,KNN (Med-Imp),0.8555176336746303
+missingness,0.1,27_PageBlocks,43,CRSOD (Native NaN),0.9638269869950256
+missingness,0.1,27_PageBlocks,43,ECOD (Med-Imp),0.9032367440719178
+missingness,0.1,27_PageBlocks,43,IForest (Med-Imp),0.8724798679426263
+missingness,0.1,27_PageBlocks,43,KNN (Med-Imp),0.8459523968859444
+missingness,0.2,27_PageBlocks,43,CRSOD (Native NaN),0.96370206785786
+missingness,0.2,27_PageBlocks,43,ECOD (Med-Imp),0.897695688059069
+missingness,0.2,27_PageBlocks,43,IForest (Med-Imp),0.8661491445269803
+missingness,0.2,27_PageBlocks,43,KNN (Med-Imp),0.8394119877757702
+missingness,0.0,27_PageBlocks,44,CRSOD (Native NaN),0.9659416895313303
+missingness,0.0,27_PageBlocks,44,ECOD (Med-Imp),0.9193111601864864
+missingness,0.0,27_PageBlocks,44,IForest (Med-Imp),0.894902853063865
+missingness,0.0,27_PageBlocks,44,KNN (Med-Imp),0.874648107252002
+missingness,0.05,27_PageBlocks,44,CRSOD (Native NaN),0.9662004506011733
+missingness,0.05,27_PageBlocks,44,ECOD (Med-Imp),0.9167860090566375
+missingness,0.05,27_PageBlocks,44,IForest (Med-Imp),0.8905619130473577
+missingness,0.05,27_PageBlocks,44,KNN (Med-Imp),0.8531084788864352
+missingness,0.1,27_PageBlocks,44,CRSOD (Native NaN),0.9653260166410136
+missingness,0.1,27_PageBlocks,44,ECOD (Med-Imp),0.9166521671239599
+missingness,0.1,27_PageBlocks,44,IForest (Med-Imp),0.8904146869214125
+missingness,0.1,27_PageBlocks,44,KNN (Med-Imp),0.8618215887037409
+missingness,0.2,27_PageBlocks,44,CRSOD (Native NaN),0.9601552566419059
+missingness,0.2,27_PageBlocks,44,ECOD (Med-Imp),0.9033750474023513
+missingness,0.2,27_PageBlocks,44,IForest (Med-Imp),0.8703250128265185
+missingness,0.2,27_PageBlocks,44,KNN (Med-Imp),0.8301188962501952
+missingness,0.0,28_pendigits,42,CRSOD (Native NaN),0.9110376302055821
+missingness,0.0,28_pendigits,42,ECOD (Med-Imp),0.926186904434913
+missingness,0.0,28_pendigits,42,IForest (Med-Imp),0.9322930972553826
+missingness,0.0,28_pendigits,42,KNN (Med-Imp),0.7473747596610957
+missingness,0.05,28_pendigits,42,CRSOD (Native NaN),0.9049948234697544
+missingness,0.05,28_pendigits,42,ECOD (Med-Imp),0.9117031840943184
+missingness,0.05,28_pendigits,42,IForest (Med-Imp),0.929166050413066
+missingness,0.05,28_pendigits,42,KNN (Med-Imp),0.7695915823279595
+missingness,0.1,28_pendigits,42,CRSOD (Native NaN),0.9162458534936297
+missingness,0.1,28_pendigits,42,ECOD (Med-Imp),0.9218766506792876
+missingness,0.1,28_pendigits,42,IForest (Med-Imp),0.9313000485959982
+missingness,0.1,28_pendigits,42,KNN (Med-Imp),0.7477339474740645
+missingness,0.2,28_pendigits,42,CRSOD (Native NaN),0.906251980815145
+missingness,0.2,28_pendigits,42,ECOD (Med-Imp),0.8528808975469585
+missingness,0.2,28_pendigits,42,IForest (Med-Imp),0.9198482959707579
+missingness,0.2,28_pendigits,42,KNN (Med-Imp),0.7787403072112237
+missingness,0.0,28_pendigits,43,CRSOD (Native NaN),0.9115869762724756
+missingness,0.0,28_pendigits,43,ECOD (Med-Imp),0.9251515983857677
+missingness,0.0,28_pendigits,43,IForest (Med-Imp),0.9540239599399944
+missingness,0.0,28_pendigits,43,KNN (Med-Imp),0.7530161211941938
+missingness,0.05,28_pendigits,43,CRSOD (Native NaN),0.9052694965032011
+missingness,0.05,28_pendigits,43,ECOD (Med-Imp),0.9124004310253757
+missingness,0.05,28_pendigits,43,IForest (Med-Imp),0.9474106784423926
+missingness,0.05,28_pendigits,43,KNN (Med-Imp),0.7545796446153521
+missingness,0.1,28_pendigits,43,CRSOD (Native NaN),0.9075408312028566
+missingness,0.1,28_pendigits,43,ECOD (Med-Imp),0.9091254833188953
+missingness,0.1,28_pendigits,43,IForest (Med-Imp),0.952819624331805
+missingness,0.1,28_pendigits,43,KNN (Med-Imp),0.765397536394177
+missingness,0.2,28_pendigits,43,CRSOD (Native NaN),0.9109425510786199
+missingness,0.2,28_pendigits,43,ECOD (Med-Imp),0.8982653341503095
+missingness,0.2,28_pendigits,43,IForest (Med-Imp),0.947590272348877
+missingness,0.2,28_pendigits,43,KNN (Med-Imp),0.8023199306978808
+missingness,0.0,28_pendigits,44,CRSOD (Native NaN),0.9094212850472225
+missingness,0.0,28_pendigits,44,ECOD (Med-Imp),0.9132878362103574
+missingness,0.0,28_pendigits,44,IForest (Med-Imp),0.9491643601174755
+missingness,0.0,28_pendigits,44,KNN (Med-Imp),0.7329755541000232
+missingness,0.05,28_pendigits,44,CRSOD (Native NaN),0.9051004669441569
+missingness,0.05,28_pendigits,44,ECOD (Med-Imp),0.8943987829871749
+missingness,0.05,28_pendigits,44,IForest (Med-Imp),0.943544127279258
+missingness,0.05,28_pendigits,44,KNN (Med-Imp),0.7620592026030553
+missingness,0.1,28_pendigits,44,CRSOD (Native NaN),0.8967440681189123
+missingness,0.1,28_pendigits,44,ECOD (Med-Imp),0.8914407657039025
+missingness,0.1,28_pendigits,44,IForest (Med-Imp),0.9503053096410234
+missingness,0.1,28_pendigits,44,KNN (Med-Imp),0.7566079993238819
+missingness,0.2,28_pendigits,44,CRSOD (Native NaN),0.9023854296520104
+missingness,0.2,28_pendigits,44,ECOD (Med-Imp),0.8854613450527161
+missingness,0.2,28_pendigits,44,IForest (Med-Imp),0.936476578841725
+missingness,0.2,28_pendigits,44,KNN (Med-Imp),0.7940691753470388
+missingness,0.0,40_vowels,42,CRSOD (Native NaN),0.7020537124802527
+missingness,0.0,40_vowels,42,ECOD (Med-Imp),0.5642969984202211
+missingness,0.0,40_vowels,42,IForest (Med-Imp),0.6944707740916273
+missingness,0.0,40_vowels,42,KNN (Med-Imp),0.9649289099526066
+missingness,0.05,40_vowels,42,CRSOD (Native NaN),0.6902053712480252
+missingness,0.05,40_vowels,42,ECOD (Med-Imp),0.5418641390205371
+missingness,0.05,40_vowels,42,IForest (Med-Imp),0.6696682464454976
+missingness,0.05,40_vowels,42,KNN (Med-Imp),0.9488151658767772
+missingness,0.1,40_vowels,42,CRSOD (Native NaN),0.691785150078989
+missingness,0.1,40_vowels,42,ECOD (Med-Imp),0.6007898894154818
+missingness,0.1,40_vowels,42,IForest (Med-Imp),0.6881516587677725
+missingness,0.1,40_vowels,42,KNN (Med-Imp),0.9334913112164297
+missingness,0.2,40_vowels,42,CRSOD (Native NaN),0.715955766192733
+missingness,0.2,40_vowels,42,ECOD (Med-Imp),0.6091627172195894
+missingness,0.2,40_vowels,42,IForest (Med-Imp),0.6799368088467614
+missingness,0.2,40_vowels,42,KNN (Med-Imp),0.9094786729857819
+missingness,0.0,40_vowels,43,CRSOD (Native NaN),0.7075829383886256
+missingness,0.0,40_vowels,43,ECOD (Med-Imp),0.5434439178515007
+missingness,0.0,40_vowels,43,IForest (Med-Imp),0.7609794628751975
+missingness,0.0,40_vowels,43,KNN (Med-Imp),0.9744075829383886
+missingness,0.05,40_vowels,43,CRSOD (Native NaN),0.709952606635071
+missingness,0.05,40_vowels,43,ECOD (Med-Imp),0.5671406003159558
+missingness,0.05,40_vowels,43,IForest (Med-Imp),0.7628751974723539
+missingness,0.05,40_vowels,43,KNN (Med-Imp),0.9677725118483411
+missingness,0.1,40_vowels,43,CRSOD (Native NaN),0.6908372827804108
+missingness,0.1,40_vowels,43,ECOD (Med-Imp),0.5334913112164298
+missingness,0.1,40_vowels,43,IForest (Med-Imp),0.7197472353870458
+missingness,0.1,40_vowels,43,KNN (Med-Imp),0.9333333333333333
+missingness,0.2,40_vowels,43,CRSOD (Native NaN),0.6783570300157978
+missingness,0.2,40_vowels,43,ECOD (Med-Imp),0.4661927330173776
+missingness,0.2,40_vowels,43,IForest (Med-Imp),0.6496050552922591
+missingness,0.2,40_vowels,43,KNN (Med-Imp),0.9069510268562402
+missingness,0.0,40_vowels,44,CRSOD (Native NaN),0.7153238546603475
+missingness,0.0,40_vowels,44,ECOD (Med-Imp),0.5699842022116903
+missingness,0.0,40_vowels,44,IForest (Med-Imp),0.7295418641390206
+missingness,0.0,40_vowels,44,KNN (Med-Imp),0.9777251184834123
+missingness,0.05,40_vowels,44,CRSOD (Native NaN),0.6966824644549763
+missingness,0.05,40_vowels,44,ECOD (Med-Imp),0.5308056872037914
+missingness,0.05,40_vowels,44,IForest (Med-Imp),0.6971563981042654
+missingness,0.05,40_vowels,44,KNN (Med-Imp),0.9526066350710901
+missingness,0.1,40_vowels,44,CRSOD (Native NaN),0.6954186413902054
+missingness,0.1,40_vowels,44,ECOD (Med-Imp),0.5203791469194312
+missingness,0.1,40_vowels,44,IForest (Med-Imp),0.6382306477093207
+missingness,0.1,40_vowels,44,KNN (Med-Imp),0.9091627172195893
+missingness,0.2,40_vowels,44,CRSOD (Native NaN),0.7755134281200632
+missingness,0.2,40_vowels,44,ECOD (Med-Imp),0.6104265402843602
+missingness,0.2,40_vowels,44,IForest (Med-Imp),0.7309636650868878
+missingness,0.2,40_vowels,44,KNN (Med-Imp),0.9241706161137441
+missingness,0.0,44_Wilt,42,CRSOD (Native NaN),0.7352224108980866
+missingness,0.0,44_Wilt,42,ECOD (Med-Imp),0.3407833948374489
+missingness,0.0,44_Wilt,42,IForest (Med-Imp),0.4296908350962405
+missingness,0.0,44_Wilt,42,KNN (Med-Imp),0.5882671017806154
+missingness,0.05,44_Wilt,42,CRSOD (Native NaN),0.7253849145741038
+missingness,0.05,44_Wilt,42,ECOD (Med-Imp),0.3533814614895696
+missingness,0.05,44_Wilt,42,IForest (Med-Imp),0.43913938508533107
+missingness,0.05,44_Wilt,42,KNN (Med-Imp),0.5828313395880964
+missingness,0.1,44_Wilt,42,CRSOD (Native NaN),0.6699173726200752
+missingness,0.1,44_Wilt,42,ECOD (Med-Imp),0.34573534573534576
+missingness,0.1,44_Wilt,42,IForest (Med-Imp),0.41568876704011837
+missingness,0.1,44_Wilt,42,KNN (Med-Imp),0.5569996110536651
+missingness,0.2,44_Wilt,42,CRSOD (Native NaN),0.6039672526159012
+missingness,0.2,44_Wilt,42,ECOD (Med-Imp),0.3676491514329352
+missingness,0.2,44_Wilt,42,IForest (Med-Imp),0.4298615920237542
+missingness,0.2,44_Wilt,42,KNN (Med-Imp),0.5386906738258089
+missingness,0.0,44_Wilt,43,CRSOD (Native NaN),0.744708906871069
+missingness,0.0,44_Wilt,43,ECOD (Med-Imp),0.3596425488317381
+missingness,0.0,44_Wilt,43,IForest (Med-Imp),0.4466432033999601
+missingness,0.0,44_Wilt,43,KNN (Med-Imp),0.5724056805137886
+missingness,0.05,44_Wilt,43,CRSOD (Native NaN),0.6985950499464013
+missingness,0.05,44_Wilt,43,ECOD (Med-Imp),0.36721277261817803
+missingness,0.05,44_Wilt,43,IForest (Med-Imp),0.44713650119055526
+missingness,0.05,44_Wilt,43,KNN (Med-Imp),0.5545426085966626
+missingness,0.1,44_Wilt,43,CRSOD (Native NaN),0.6650413136899624
+missingness,0.1,44_Wilt,43,ECOD (Med-Imp),0.3496532685721875
+missingness,0.1,44_Wilt,43,IForest (Med-Imp),0.4391298985893581
+missingness,0.1,44_Wilt,43,KNN (Med-Imp),0.5534990940396345
+missingness,0.2,44_Wilt,43,CRSOD (Native NaN),0.6297515486704675
+missingness,0.2,44_Wilt,43,ECOD (Med-Imp),0.35464316545397623
+missingness,0.2,44_Wilt,43,IForest (Med-Imp),0.4226423685883145
+missingness,0.2,44_Wilt,43,KNN (Med-Imp),0.5181808695322209
+missingness,0.0,44_Wilt,44,CRSOD (Native NaN),0.7670685778793886
+missingness,0.0,44_Wilt,44,ECOD (Med-Imp),0.40369783613026855
+missingness,0.0,44_Wilt,44,IForest (Med-Imp),0.4578752146319714
+missingness,0.0,44_Wilt,44,KNN (Med-Imp),0.5593996945348297
+missingness,0.05,44_Wilt,44,CRSOD (Native NaN),0.7256789959492661
+missingness,0.05,44_Wilt,44,ECOD (Med-Imp),0.40258791610142963
+missingness,0.05,44_Wilt,44,IForest (Med-Imp),0.45261020936696605
+missingness,0.05,44_Wilt,44,KNN (Med-Imp),0.5480728183430886
+missingness,0.1,44_Wilt,44,CRSOD (Native NaN),0.7362469524631687
+missingness,0.1,44_Wilt,44,ECOD (Med-Imp),0.414797036418658
+missingness,0.1,44_Wilt,44,IForest (Med-Imp),0.46055989299232547
+missingness,0.1,44_Wilt,44,KNN (Med-Imp),0.5526737688899851
+missingness,0.2,44_Wilt,44,CRSOD (Native NaN),0.6650697731778813
+missingness,0.2,44_Wilt,44,ECOD (Med-Imp),0.41178033069924963
+missingness,0.2,44_Wilt,44,IForest (Med-Imp),0.4475444205173935
+missingness,0.2,44_Wilt,44,KNN (Med-Imp),0.5331790196655061
